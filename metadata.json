@@ -1,0 +1,6 @@
+{
+  "name": "FinTrack",
+  "description": "Фінансовий трекер FinTrack з розпізнаванням чеків, бюджетами, ML-аналітикою та ШІ-помічником.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
